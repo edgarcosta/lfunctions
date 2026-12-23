@@ -751,7 +751,7 @@ ostream& operator<<(ostream &s, artin_rep &AR) {
 void lpoly(const int64_t &p, artin_rep &AR) {
   size_t c;
   // is a hard prime?
-  auto hp = AR.hard_primes.find(ZZ(p));
+  auto hp = AR.hard_primes.find(ZZ(slong(p)));
   if( hp != AR.hard_primes.end() ) {
     c = hp->second;
   } else {
